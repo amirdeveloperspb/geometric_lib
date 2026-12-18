@@ -1,3 +1,10 @@
+def area(a, b):
+    """Вычисляет площадь прямоугольника."""
+    if a < 0 or b < 0:
+        raise ValueError("Размер не может быть отрицательным")
+    return a * b
+
+
 def perimeter(a, b):
     """
     Вычисляет периметр прямоугольника.
@@ -12,4 +19,6 @@ def perimeter(a, b):
     Пример:
         perimeter(5, 10) -> 30
     """
+    if a < 0 or b < 0:
+        raise ValueError("Размер не может быть отрицательным")
     return 2 * (a + b)

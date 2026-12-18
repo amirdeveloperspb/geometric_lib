@@ -12,6 +12,8 @@ def area(a):
     Пример:
         area(5, 10) -> 50
     """
+    if a < 0:
+        raise ValueError("Размер не может быть отрицательным")
     return a * a
 
 
@@ -28,4 +30,6 @@ def perimeter(a):
     Пример:
         perimetr(5) -> 20
     """
+    if a < 0:
+        raise ValueError("Размер не может быть отрицательным")
     return 4 * a
